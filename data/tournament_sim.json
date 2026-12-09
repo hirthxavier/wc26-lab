@@ -225,11 +225,11 @@
       "semi": 0.0298,
       "win_group": 0.2192
     },
-    "Ivory Coast": {
+    "Austria": {
       "champion": 0.0009,
-      "final": 0.0058,
-      "semi": 0.0211,
-      "win_group": 0.1232
+      "final": 0.0057,
+      "semi": 0.0221,
+      "win_group": 0.0748
     },
     "Australia": {
       "champion": 0.0009,
@@ -237,11 +237,11 @@
       "semi": 0.0185,
       "win_group": 0.1222
     },
-    "Austria": {
+    "Ivory Coast": {
       "champion": 0.0009,
-      "final": 0.0057,
-      "semi": 0.0221,
-      "win_group": 0.0748
+      "final": 0.0058,
+      "semi": 0.0211,
+      "win_group": 0.1232
     },
     "Iran": {
       "champion": 0.0008,
@@ -267,12 +267,6 @@
       "semi": 0.0077,
       "win_group": 0.0316
     },
-    "Czech Republic": {
-      "champion": 0.0002,
-      "final": 0.0008,
-      "semi": 0.005,
-      "win_group": 0.0349
-    },
     "DR Congo": {
       "champion": 0.0002,
       "final": 0.0013,
@@ -285,22 +279,34 @@
       "semi": 0.0086,
       "win_group": 0.0813
     },
+    "Czech Republic": {
+      "champion": 0.0002,
+      "final": 0.0008,
+      "semi": 0.005,
+      "win_group": 0.0349
+    },
     "Haiti": {
       "champion": 0.0001,
       "final": 0.0005,
       "semi": 0.001,
       "win_group": 0.0093
     },
-    "Uzbekistan": {
-      "champion": 0.0,
-      "final": 0.0002,
-      "semi": 0.0023,
-      "win_group": 0.0279
-    },
-    "Cape Verde": {
+    "South Africa": {
       "champion": 0.0,
       "final": 0.0,
       "semi": 0.0005,
+      "win_group": 0.0112
+    },
+    "Cura\u00e7ao": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0002,
+      "win_group": 0.0081
+    },
+    "Qatar": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0,
       "win_group": 0.0016
     },
     "Bosnia and Herzegovina": {
@@ -308,6 +314,36 @@
       "final": 0.0002,
       "semi": 0.0019,
       "win_group": 0.0312
+    },
+    "Iraq": {
+      "champion": 0.0,
+      "final": 0.0002,
+      "semi": 0.0013,
+      "win_group": 0.0099
+    },
+    "Tunisia": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.001,
+      "win_group": 0.0223
+    },
+    "New Zealand": {
+      "champion": 0.0,
+      "final": 0.0003,
+      "semi": 0.0013,
+      "win_group": 0.0255
+    },
+    "Jordan": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0017,
+      "win_group": 0.0118
+    },
+    "Cape Verde": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0005,
+      "win_group": 0.0016
     },
     "Saudi Arabia": {
       "champion": 0.0,
@@ -321,47 +357,11 @@
       "semi": 0.0006,
       "win_group": 0.009
     },
-    "Tunisia": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.001,
-      "win_group": 0.0223
-    },
-    "Iraq": {
+    "Uzbekistan": {
       "champion": 0.0,
       "final": 0.0002,
-      "semi": 0.0013,
-      "win_group": 0.0099
-    },
-    "Cura\u00e7ao": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.0002,
-      "win_group": 0.0081
-    },
-    "South Africa": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.0005,
-      "win_group": 0.0112
-    },
-    "Qatar": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.0,
-      "win_group": 0.0016
-    },
-    "Jordan": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.0017,
-      "win_group": 0.0118
-    },
-    "New Zealand": {
-      "champion": 0.0,
-      "final": 0.0003,
-      "semi": 0.0013,
-      "win_group": 0.0255
+      "semi": 0.0023,
+      "win_group": 0.0279
     }
   },
   "method_notes": [

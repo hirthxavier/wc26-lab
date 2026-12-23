@@ -249,17 +249,17 @@
       "semi": 0.0241,
       "win_group": 0.1953
     },
-    "South Korea": {
-      "champion": 0.0007,
-      "final": 0.0047,
-      "semi": 0.0223,
-      "win_group": 0.101
-    },
     "Scotland": {
       "champion": 0.0007,
       "final": 0.0039,
       "semi": 0.0191,
       "win_group": 0.0863
+    },
+    "South Korea": {
+      "champion": 0.0007,
+      "final": 0.0047,
+      "semi": 0.0223,
+      "win_group": 0.101
     },
     "Panama": {
       "champion": 0.0003,
@@ -291,12 +291,6 @@
       "semi": 0.001,
       "win_group": 0.0093
     },
-    "Uzbekistan": {
-      "champion": 0.0,
-      "final": 0.0002,
-      "semi": 0.0023,
-      "win_group": 0.0279
-    },
     "South Africa": {
       "champion": 0.0,
       "final": 0.0,
@@ -309,47 +303,29 @@
       "semi": 0.0019,
       "win_group": 0.0312
     },
-    "Cape Verde": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.0005,
-      "win_group": 0.0016
-    },
-    "New Zealand": {
-      "champion": 0.0,
-      "final": 0.0003,
-      "semi": 0.0013,
-      "win_group": 0.0255
-    },
-    "Ghana": {
-      "champion": 0.0,
-      "final": 0.0002,
-      "semi": 0.0006,
-      "win_group": 0.009
-    },
-    "Tunisia": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.001,
-      "win_group": 0.0223
-    },
-    "Jordan": {
-      "champion": 0.0,
-      "final": 0.0,
-      "semi": 0.0017,
-      "win_group": 0.0118
-    },
     "Cura\u00e7ao": {
       "champion": 0.0,
       "final": 0.0,
       "semi": 0.0002,
       "win_group": 0.0081
     },
-    "Iraq": {
+    "Cape Verde": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0005,
+      "win_group": 0.0016
+    },
+    "Uzbekistan": {
       "champion": 0.0,
       "final": 0.0002,
-      "semi": 0.0013,
-      "win_group": 0.0099
+      "semi": 0.0023,
+      "win_group": 0.0279
+    },
+    "Qatar": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0,
+      "win_group": 0.0016
     },
     "Saudi Arabia": {
       "champion": 0.0,
@@ -357,11 +333,35 @@
       "semi": 0.0017,
       "win_group": 0.0016
     },
-    "Qatar": {
+    "Iraq": {
+      "champion": 0.0,
+      "final": 0.0002,
+      "semi": 0.0013,
+      "win_group": 0.0099
+    },
+    "Tunisia": {
       "champion": 0.0,
       "final": 0.0,
-      "semi": 0.0,
-      "win_group": 0.0016
+      "semi": 0.001,
+      "win_group": 0.0223
+    },
+    "Ghana": {
+      "champion": 0.0,
+      "final": 0.0002,
+      "semi": 0.0006,
+      "win_group": 0.009
+    },
+    "Jordan": {
+      "champion": 0.0,
+      "final": 0.0,
+      "semi": 0.0017,
+      "win_group": 0.0118
+    },
+    "New Zealand": {
+      "champion": 0.0,
+      "final": 0.0003,
+      "semi": 0.0013,
+      "win_group": 0.0255
     }
   },
   "method_notes": [
